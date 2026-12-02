@@ -278,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2469-convert-the-temperature](https://github.com/RishiB712/Leetcode-soln/tree/master/2469-convert-the-temperature) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/RishiB712/Leetcode-soln/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2523-closest-prime-numbers-in-range](https://github.com/RishiB712/Leetcode-soln/tree/master/2523-closest-prime-numbers-in-range) |
+| [2652-sum-multiples](https://github.com/RishiB712/Leetcode-soln/tree/master/2652-sum-multiples) |
 | [2769-find-the-maximum-achievable-number](https://github.com/RishiB712/Leetcode-soln/tree/master/2769-find-the-maximum-achievable-number) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/RishiB712/Leetcode-soln/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/RishiB712/Leetcode-soln/tree/master/2816-double-a-number-represented-as-a-linked-list) |

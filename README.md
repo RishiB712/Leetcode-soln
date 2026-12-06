@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/RishiB712/Leetcode-soln/tree/master/0056-merge-intervals) |
 | [0066-plus-one](https://github.com/RishiB712/Leetcode-soln/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/RishiB712/Leetcode-soln/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/RishiB712/Leetcode-soln/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/RishiB712/Leetcode-soln/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/RishiB712/Leetcode-soln/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/RishiB712/Leetcode-soln/tree/master/0088-merge-sorted-array) |
@@ -391,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/RishiB712/Leetcode-soln/tree/master/0067-add-binary) |
+| [0078-subsets](https://github.com/RishiB712/Leetcode-soln/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/RishiB712/Leetcode-soln/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/RishiB712/Leetcode-soln/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/RishiB712/Leetcode-soln/tree/master/0191-number-of-1-bits) |
@@ -690,6 +692,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/RishiB712/Leetcode-soln/tree/master/0078-subsets) |
 | [1079-letter-tile-possibilities](https://github.com/RishiB712/Leetcode-soln/tree/master/1079-letter-tile-possibilities) |
 ## Bracket Sequences
 |  |

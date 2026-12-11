@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/RishiB712/Leetcode-soln/tree/master/0561-array-partition) |
 | [0566-reshape-the-matrix](https://github.com/RishiB712/Leetcode-soln/tree/master/0566-reshape-the-matrix) |
 | [0575-distribute-candies](https://github.com/RishiB712/Leetcode-soln/tree/master/0575-distribute-candies) |
+| [0605-can-place-flowers](https://github.com/RishiB712/Leetcode-soln/tree/master/0605-can-place-flowers) |
 | [0628-maximum-product-of-three-numbers](https://github.com/RishiB712/Leetcode-soln/tree/master/0628-maximum-product-of-three-numbers) |
 | [0636-exclusive-time-of-functions](https://github.com/RishiB712/Leetcode-soln/tree/master/0636-exclusive-time-of-functions) |
 | [0682-baseball-game](https://github.com/RishiB712/Leetcode-soln/tree/master/0682-baseball-game) |
@@ -182,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/RishiB712/Leetcode-soln/tree/master/0135-candy) |
 | [0402-remove-k-digits](https://github.com/RishiB712/Leetcode-soln/tree/master/0402-remove-k-digits) |
 | [0561-array-partition](https://github.com/RishiB712/Leetcode-soln/tree/master/0561-array-partition) |
+| [0605-can-place-flowers](https://github.com/RishiB712/Leetcode-soln/tree/master/0605-can-place-flowers) |
 | [0678-valid-parenthesis-string](https://github.com/RishiB712/Leetcode-soln/tree/master/0678-valid-parenthesis-string) |
 | [0769-max-chunks-to-make-sorted](https://github.com/RishiB712/Leetcode-soln/tree/master/0769-max-chunks-to-make-sorted) |
 | [0807-max-increase-to-keep-city-skyline](https://github.com/RishiB712/Leetcode-soln/tree/master/0807-max-increase-to-keep-city-skyline) |

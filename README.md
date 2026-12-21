@@ -424,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/RishiB712/Leetcode-soln/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/RishiB712/Leetcode-soln/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/RishiB712/Leetcode-soln/tree/master/0137-single-number-ii) |
+| [0190-reverse-bits](https://github.com/RishiB712/Leetcode-soln/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/RishiB712/Leetcode-soln/tree/master/0191-number-of-1-bits) |
 | [0260-single-number-iii](https://github.com/RishiB712/Leetcode-soln/tree/master/0260-single-number-iii) |
 | [0287-find-the-duplicate-number](https://github.com/RishiB712/Leetcode-soln/tree/master/0287-find-the-duplicate-number) |
@@ -659,6 +660,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/RishiB712/Leetcode-soln/tree/master/0053-maximum-subarray) |
 | [0148-sort-list](https://github.com/RishiB712/Leetcode-soln/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/RishiB712/Leetcode-soln/tree/master/0169-majority-element) |
+| [0190-reverse-bits](https://github.com/RishiB712/Leetcode-soln/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/RishiB712/Leetcode-soln/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/RishiB712/Leetcode-soln/tree/master/0215-kth-largest-element-in-an-array) |
 ## Quickselect

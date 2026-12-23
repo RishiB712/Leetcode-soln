@@ -2,7 +2,8 @@ class Solution {
 public:
     int calculate(string s) {
         stack<int> st;
-        int ans=0,n=0,si=1;
+        int ans=0,si=1;
+        long n=0;
         for(int i=0;i<s.size();i++)
         {
             if(isalnum(s[i]))

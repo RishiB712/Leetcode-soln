@@ -270,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/RishiB712/Leetcode-soln/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/RishiB712/Leetcode-soln/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/RishiB712/Leetcode-soln/tree/master/0204-count-primes) |
+| [0224-basic-calculator](https://github.com/RishiB712/Leetcode-soln/tree/master/0224-basic-calculator) |
 | [0233-number-of-digit-one](https://github.com/RishiB712/Leetcode-soln/tree/master/0233-number-of-digit-one) |
 | [0258-add-digits](https://github.com/RishiB712/Leetcode-soln/tree/master/0258-add-digits) |
 | [0319-bulb-switcher](https://github.com/RishiB712/Leetcode-soln/tree/master/0319-bulb-switcher) |
@@ -347,6 +348,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/RishiB712/Leetcode-soln/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/RishiB712/Leetcode-soln/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/RishiB712/Leetcode-soln/tree/master/0151-reverse-words-in-a-string) |
+| [0224-basic-calculator](https://github.com/RishiB712/Leetcode-soln/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/RishiB712/Leetcode-soln/tree/master/0242-valid-anagram) |
 | [0299-bulls-and-cows](https://github.com/RishiB712/Leetcode-soln/tree/master/0299-bulls-and-cows) |
 | [0402-remove-k-digits](https://github.com/RishiB712/Leetcode-soln/tree/master/0402-remove-k-digits) |
@@ -448,6 +450,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/RishiB712/Leetcode-soln/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/RishiB712/Leetcode-soln/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/RishiB712/Leetcode-soln/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0224-basic-calculator](https://github.com/RishiB712/Leetcode-soln/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/RishiB712/Leetcode-soln/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/RishiB712/Leetcode-soln/tree/master/0402-remove-k-digits) |
 | [0445-add-two-numbers-ii](https://github.com/RishiB712/Leetcode-soln/tree/master/0445-add-two-numbers-ii) |
@@ -550,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/RishiB712/Leetcode-soln/tree/master/0024-swap-nodes-in-pairs) |
 | [0203-remove-linked-list-elements](https://github.com/RishiB712/Leetcode-soln/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/RishiB712/Leetcode-soln/tree/master/0206-reverse-linked-list) |
+| [0224-basic-calculator](https://github.com/RishiB712/Leetcode-soln/tree/master/0224-basic-calculator) |
 | [0233-number-of-digit-one](https://github.com/RishiB712/Leetcode-soln/tree/master/0233-number-of-digit-one) |
 | [0234-palindrome-linked-list](https://github.com/RishiB712/Leetcode-soln/tree/master/0234-palindrome-linked-list) |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/RishiB712/Leetcode-soln/tree/master/1545-find-kth-bit-in-nth-binary-string) |

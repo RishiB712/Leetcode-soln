@@ -257,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview ! - Created using
 | [3561-resulting-string-after-adjacent-removals](https://github.com/RishiB712/Leetcode-soln/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3701-compute-alternating-sum](https://github.com/RishiB712/Leetcode-soln/tree/master/3701-compute-alternating-sum) |
 | [3847-find-the-score-difference-in-a-game](https://github.com/RishiB712/Leetcode-soln/tree/master/3847-find-the-score-difference-in-a-game) |
+| [3894-traffic-signal-color](https://github.com/RishiB712/Leetcode-soln/tree/master/3894-traffic-signal-color) |
 | [3925-concatenate-array-with-reverse](https://github.com/RishiB712/Leetcode-soln/tree/master/3925-concatenate-array-with-reverse) |
 ## Math
 |  |
@@ -328,6 +329,7 @@ A collection of LeetCode questions to ace the coding interview ! - Created using
 | [3783-mirror-distance-of-an-integer](https://github.com/RishiB712/Leetcode-soln/tree/master/3783-mirror-distance-of-an-integer) |
 | [3871-count-commas-in-range-ii](https://github.com/RishiB712/Leetcode-soln/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/RishiB712/Leetcode-soln/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/RishiB712/Leetcode-soln/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/RishiB712/Leetcode-soln/tree/master/3895-count-digit-appearances) |
 ## Matrix
 |  |
@@ -414,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview ! - Created using
 | [3760-maximum-substrings-with-distinct-start](https://github.com/RishiB712/Leetcode-soln/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3794-reverse-string-prefix](https://github.com/RishiB712/Leetcode-soln/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/RishiB712/Leetcode-soln/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/RishiB712/Leetcode-soln/tree/master/3894-traffic-signal-color) |
 | [3941-password-strength](https://github.com/RishiB712/Leetcode-soln/tree/master/3941-password-strength) |
 ## Prefix Sum
 |  |

@@ -1,7 +1,7 @@
 class Solution {
 public:
     bool containsNearbyDuplicate(vector<int>& nums, int k) {
-        map<int,int> ind;
+        unordered_map<int,int> ind;
         for(int i=0;i<nums.size();i++)
         {
             if(ind.count(nums[i]) && i-ind[nums[i]]<=k)

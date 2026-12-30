@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview ! - Created using
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/RishiB712/Leetcode-soln/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/RishiB712/Leetcode-soln/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/RishiB712/Leetcode-soln/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RishiB712/Leetcode-soln/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/RishiB712/Leetcode-soln/tree/master/2073-time-needed-to-buy-tickets) |
 | [2079-watering-plants](https://github.com/RishiB712/Leetcode-soln/tree/master/2079-watering-plants) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/RishiB712/Leetcode-soln/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview ! - Created using
 | [2000-reverse-prefix-of-word](https://github.com/RishiB712/Leetcode-soln/tree/master/2000-reverse-prefix-of-word) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/RishiB712/Leetcode-soln/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/RishiB712/Leetcode-soln/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RishiB712/Leetcode-soln/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/RishiB712/Leetcode-soln/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2109-adding-spaces-to-a-string](https://github.com/RishiB712/Leetcode-soln/tree/master/2109-adding-spaces-to-a-string) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/RishiB712/Leetcode-soln/tree/master/2114-maximum-number-of-words-found-in-sentences) |
@@ -610,6 +612,7 @@ A collection of LeetCode questions to ace the coding interview ! - Created using
 | [1833-maximum-ice-cream-bars](https://github.com/RishiB712/Leetcode-soln/tree/master/1833-maximum-ice-cream-bars) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/RishiB712/Leetcode-soln/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/RishiB712/Leetcode-soln/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RishiB712/Leetcode-soln/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/RishiB712/Leetcode-soln/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3467-transform-array-by-parity](https://github.com/RishiB712/Leetcode-soln/tree/master/3467-transform-array-by-parity) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/RishiB712/Leetcode-soln/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -663,6 +666,7 @@ A collection of LeetCode questions to ace the coding interview ! - Created using
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/RishiB712/Leetcode-soln/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1512-number-of-good-pairs](https://github.com/RishiB712/Leetcode-soln/tree/master/1512-number-of-good-pairs) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/RishiB712/Leetcode-soln/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/RishiB712/Leetcode-soln/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/RishiB712/Leetcode-soln/tree/master/2295-replace-elements-in-an-array) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/RishiB712/Leetcode-soln/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/RishiB712/Leetcode-soln/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |

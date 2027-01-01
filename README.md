@@ -589,6 +589,7 @@ A collection of LeetCode questions to ace the coding interview ! - Created using
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RishiB712/Leetcode-soln/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/RishiB712/Leetcode-soln/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/RishiB712/Leetcode-soln/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/RishiB712/Leetcode-soln/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/RishiB712/Leetcode-soln/tree/master/0287-find-the-duplicate-number) |
 | [0367-valid-perfect-square](https://github.com/RishiB712/Leetcode-soln/tree/master/0367-valid-perfect-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/RishiB712/Leetcode-soln/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -853,4 +854,8 @@ A collection of LeetCode questions to ace the coding interview ! - Created using
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/RishiB712/Leetcode-soln/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/RishiB712/Leetcode-soln/tree/master/1992-find-all-groups-of-farmland) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/RishiB712/Leetcode-soln/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
